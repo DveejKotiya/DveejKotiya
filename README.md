@@ -181,6 +181,10 @@ Turning concepts into working prototypes and documenting the journey.
 
 <div align="center">
 
+<div align="center">
+<img src="https://img.shields.io/badge/TECH%20STACK-CODE%20%7C%20TOOLS%20%7C%20DATA-38BDF8?style=for-the-badge&labelColor=10121d"/>
+</div>
+
 **Languages & Web**
 
 <img src="https://skillicons.dev/icons?i=python,java,kotlin,html,css,js&perline=6&theme=dark" alt="Python, Java, Kotlin, HTML, CSS and JavaScript"/>
