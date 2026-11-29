@@ -138,13 +138,14 @@ Turning concepts into working prototypes and documenting the journey.
 |:--|:--|:--|
 | 🚌 **[SmartBusFaceRecognition](https://github.com/DveejKotiya/SmartBusFaceRecognition)** | Face recognition, liveness checks, and automated student bus-pass validation | Python · PyTorch · OpenCV |
 
+| 🤖 **[MyPersonalAI](https://github.com/DveejKotiya/MyPersonalAI)** | Personal AI assistant project | Python · AI |
+| 💧 **[AquaServe](https://github.com/DveejKotiya/AquaServe-sem-6)** | Water-service platform project | JavaScript · Web |
+
 <div align="center">
 <img src="https://img.shields.io/badge/PROJECT%20SPOTLIGHT-SMART%20BUS%20FACE%20RECOGNITION-FF4545?style=for-the-badge&labelColor=10121d"/>
 <p><i>Exploring how computer vision can make everyday verification workflows smarter.</i></p>
 <a href="https://github.com/DveejKotiya/SmartBusFaceRecognition">Explore the repository →</a>
 </div>
-| 🤖 **[MyPersonalAI](https://github.com/DveejKotiya/MyPersonalAI)** | Personal AI assistant project | Python · AI |
-| 💧 **[AquaServe](https://github.com/DveejKotiya/AquaServe-sem-6)** | Water-service platform project | JavaScript · Web |
 
 *Explore the repositories for source code, implementation details, and updates.*
 
