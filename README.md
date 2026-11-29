@@ -198,6 +198,10 @@ Turning concepts into working prototypes and documenting the journey.
 ## 📊 GITHUB DASHBOARD
 
 <div align="center">
+<i>A snapshot of my coding activity, language exploration, and open-source journey.</i>
+</div>
+
+<div align="center">
 
 <a href="https://github.com/DveejKotiya">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=DveejKotiya&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF5555&icon_color=38BDF8&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
