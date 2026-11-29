@@ -43,6 +43,14 @@
 
 </div>
 
+## 🪪 PROFILE QUICK FACTS
+
+<div align="center">
+<img src="https://img.shields.io/badge/ROLE-MSc%20STUDENT-FF4545?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/INTEREST-AI%20%26%20ML-38BDF8?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge-MINDSET-CURIOUS%20BUILDER-A855F7?style=for-the-badge&labelColor=10121d"/>
+</div>
+
 ## 🕸️ ABOUT ME
 
 <div align="center">
