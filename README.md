@@ -153,6 +153,15 @@ Turning concepts into working prototypes and documenting the journey.
   <img src="assets/neon-pulse-divider.svg" width="92%" alt="Animated neon section divider"/>
 </div>
 
+## 🔁 MY PROJECT BUILD CYCLE
+
+<div align="center">
+<img src="https://img.shields.io/badge/01%20DISCOVER-FF4545?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/02%20DESIGN-A855F7?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/03%20DEVELOP-38BDF8?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/04%20REFINE-22C55E?style=for-the-badge&labelColor=10121d"/>
+</div>
+
 ## 🔬 CURRENT EXPLORATION
 
 <div align="center">
