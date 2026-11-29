@@ -277,6 +277,11 @@ Have an interesting idea, a learning resource, or a project worth building toget
 
 ### 🕷️ A NEW DAY. A NEW IDEA. A NEW BUILD.
 
+<div align="center">
+<img src="https://img.shields.io/badge/KEEP%20EXPLORING-KEEP%20CREATING-FF4545?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/POWERED%20BY-CURIOSITY-38BDF8?style=for-the-badge&labelColor=10121d"/>
+</div>
+
 *Thanks for stopping by. Let's keep learning, creating, and building.*
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=14&duration=2400&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=ENDLESS+CURIOSITY.;CONSISTENT+PROGRESS.;ONE+BUILD+AT+A+TIME." alt="Animated closing message"/>
