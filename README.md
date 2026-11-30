@@ -196,6 +196,15 @@ Turning concepts into working prototypes and documenting the journey.
 
 </div>
 
+## 🧩 SKILLS IN PROGRESS
+
+<div align="center">
+<img src="https://img.shields.io/badge/PYTHON-PRACTICING-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20%26%20ML-EXPLORING-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/WEB- BUILDING-38BDF8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROBLEM%20SOLVING-GROWING-FF4545?style=for-the-badge"/>
+</div>
+
 ## 📊 GITHUB DASHBOARD
 
 <div align="center">
