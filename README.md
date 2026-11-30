@@ -240,6 +240,14 @@ Turning concepts into working prototypes and documenting the journey.
 
 </div>
 
+## ✅ PROJECT QUALITY CHECKLIST
+
+- [ ] Clear project purpose and README
+- [ ] Organized source-code structure
+- [ ] Setup and usage instructions
+- [ ] Test important features and edge cases
+- [ ] Record improvements and future work
+
 ## ⚙️ HOW I BUILD
 
 - **Understand first:** define the problem before choosing a tool.
