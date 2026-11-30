@@ -296,6 +296,10 @@ Have an interesting idea, a learning resource, or a project worth building toget
 <img src="https://img.shields.io/badge/OPEN%20TO-IDEAS%20%26%20COLLABORATION-FF4545?style=for-the-badge&labelColor=10121d"/>
 </div>
 
+<div align="center">
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-SHARE%20IDEAS%20%26%20BUILD-FF4545?style=for-the-badge&labelColor=10121d"/>
+</div>
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
