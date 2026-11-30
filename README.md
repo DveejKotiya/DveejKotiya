@@ -150,6 +150,12 @@ Turning concepts into working prototypes and documenting the journey.
 *Explore the repositories for source code, implementation details, and updates.*
 
 <div align="center">
+<a href="https://github.com/DveejKotiya/SmartBusFaceRecognition"><img src="https://img.shields.io/badge/OPEN-SMART%20BUS%20AI-FF4545?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/DveejKotiya/MyPersonalAI"><img src="https://img.shields.io/badge/OPEN-PERSONAL%20AI-38BDF8?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/DveejKotiya/AquaServe-sem-6"><img src="https://img.shields.io/badge/OPEN-AQUASERVE-A855F7?style=for-the-badge&logo=github&logoColor=white"/></a>
+</div>
+
+<div align="center">
 <img src="https://img.shields.io/badge/IDEA-FF4545?style=flat-square&labelColor=10121d"/> ➜
 <img src="https://img.shields.io/badge/PLAN-A855F7?style=flat-square&labelColor=10121d"/> ➜
 <img src="https://img.shields.io/badge/BUILD-38BDF8?style=flat-square&labelColor=10121d"/> ➜
