@@ -261,6 +261,16 @@ Turning concepts into working prototypes and documenting the journey.
 <img src="https://img.shields.io/badge/ITERATE-A855F7?style=flat-square&labelColor=10121d"/>
 </div>
 
+## 💡 LEARNING PRINCIPLES
+
+<div align="center">
+<img src="https://img.shields.io/badge/STAY-CURIOUS-FF4545?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/LEARN-BY%20BUILDING-38BDF8?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/IMPROVE-EVERY%20DAY-A855F7?style=for-the-badge&labelColor=10121d"/>
+</div>
+
+I believe consistent practice, thoughtful experimentation, and learning from mistakes are key to becoming a better developer.
+
 ## 🎯 NEXT MISSIONS
 
 - [ ] Keep improving Python and problem-solving fundamentals
