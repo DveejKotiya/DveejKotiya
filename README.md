@@ -233,6 +233,12 @@ Turning concepts into working prototypes and documenting the journey.
 <img src="https://img.shields.io/badge/PROBLEM%20SOLVING-GROWING-FF4545?style=for-the-badge"/>
 </div>
 
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:7C3AED,100:FF4545&height=4&section=header&animation=fadeIn" width="100%" alt="Animated electric gradient SVG divider"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=2100&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=CODE+%7C+LEARN+%7C+REPEAT;SMALL+STEPS%2C+REAL+PROGRESS;BUILDING+THE+NEXT+VERSION..." alt="Animated SVG developer progress ticker"/>
+</div>
+
 ## 📊 GITHUB DASHBOARD
 
 <div align="center">
