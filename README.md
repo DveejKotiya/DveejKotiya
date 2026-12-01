@@ -187,6 +187,12 @@ Turning concepts into working prototypes and documenting the journey.
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2200&pause=700&color=38BDF8&center=true&vCenter=true&width=680&lines=STATUS%3A+LEARNING+IN+PROGRESS;MODE%3A+BUILDING+PROJECTS;MISSION%3A+MAKE+IDEAS+REAL" alt="Animated SVG coding status"/>
 </div>
 
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4545,45:A855F7,100:38BDF8&height=5&section=header&animation=twinkling" width="100%" alt="Animated red purple and blue neon SVG separator"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=15&duration=2300&pause=750&color=FF4545&center=true&vCenter=true&width=620&lines=CREATING+WITH+PURPOSE;EXPERIMENTING+WITH+AI;TURNING+IDEAS+INTO+IMPACT" alt="Animated SVG creator mission"/>
+</div>
+
 ## 🔬 CURRENT EXPLORATION
 
 <div align="center">
