@@ -116,6 +116,10 @@ Turning concepts into working prototypes and documenting the journey.
 <img src="https://img.shields.io/badge/LEARNING%20ROADMAP-EXPLORE%20%7C%20LEARN%20%7C%20BUILD-FF4545?style=for-the-badge&labelColor=10121d" alt="Learning roadmap"/>
 </div>
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4545,50:7C3AED,100:38BDF8&height=3&section=header&reversal=true" width="100%" alt="Red purple blue SVG energy line"/>
+</div>
+
 ## 🚀 FEATURED BUILDS
 
 <div align="center">
