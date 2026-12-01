@@ -196,6 +196,10 @@ Turning concepts into working prototypes and documenting the journey.
 <p><i>Learning through experiments, practical projects, and continuous improvement.</i></p>
 </div>
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:10121d,100:FF4545&height=4&section=header" width="100%" alt="Blue and red SVG tech pulse"/>
+</div>
+
 ## 🧰 TECH TOOLKIT
 
 <div align="center">
