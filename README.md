@@ -329,6 +329,10 @@ Have an interesting idea, a learning resource, or a project worth building toget
 
 <img src="assets/neon-pulse-divider.svg" width="96%" alt="Red and blue comic web divider"/>
 
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&duration=2500&pause=850&color=FF4545&center=true&vCenter=true&width=700&lines=THANKS+FOR+VISITING.;KEEP+LEARNING.;KEEP+BUILDING." alt="Animated SVG footer message"/>
+</div>
+
 ### 🕷️ A NEW DAY. A NEW IDEA. A NEW BUILD.
 
 <div align="center">
