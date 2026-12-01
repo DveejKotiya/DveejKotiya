@@ -51,6 +51,10 @@
 <img src="https://img.shields.io/badge-MINDSET-CURIOUS%20BUILDER-A855F7?style=for-the-badge&labelColor=10121d"/>
 </div>
 
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2600&pause=900&color=FF4545&center=true&vCenter=true&width=720&lines=CURIOUS+MIND.;CREATIVE+BUILDER.;AI+%26+ML+EXPLORER." alt="Animated SVG identity ribbon"/>
+</div>
+
 ## 🕸️ ABOUT ME
 
 <div align="center">
