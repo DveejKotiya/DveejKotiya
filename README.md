@@ -183,6 +183,10 @@ Turning concepts into working prototypes and documenting the journey.
 <img src="https://img.shields.io/badge/04%20REFINE-22C55E?style=for-the-badge&labelColor=10121d"/>
 </div>
 
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2200&pause=700&color=38BDF8&center=true&vCenter=true&width=680&lines=STATUS%3A+LEARNING+IN+PROGRESS;MODE%3A+BUILDING+PROJECTS;MISSION%3A+MAKE+IDEAS+REAL" alt="Animated SVG coding status"/>
+</div>
+
 ## 🔬 CURRENT EXPLORATION
 
 <div align="center">
