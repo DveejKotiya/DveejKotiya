@@ -269,6 +269,15 @@ A project direction focused on using face recognition and verification checks to
 
 </div>
 
+## 🗺️ LEARNING ROADMAP
+
+| Area | Current direction |
+|:--|:--|
+| Python | Strengthen fundamentals and write cleaner code |
+| AI & Machine Learning | Understand model behaviour and practical use cases |
+| Computer Vision | Explore detection, embeddings, and recognition workflows |
+| Software Development | Improve project structure, testing, and documentation |
+
 ## 🧩 SKILLS IN PROGRESS
 
 <div align="center">
