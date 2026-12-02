@@ -328,6 +328,15 @@ A project direction focused on using face recognition and verification checks to
 
 </div>
 
+## 🔐 RESPONSIBLE AI NOTES
+
+When building intelligent applications, I aim to consider more than whether a model works:
+
+- Use data only for a clear, stated project purpose.
+- Protect personal information and restrict access to stored data.
+- Test performance across realistic conditions and different inputs.
+- Keep a human review path for important verification decisions.
+
 ## ✅ PROJECT QUALITY CHECKLIST
 
 - [ ] Clear project purpose and README
