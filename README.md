@@ -401,6 +401,11 @@ Have an interesting idea, a learning resource, or a project worth building toget
 <img src="https://img.shields.io/badge/LET'S%20CONNECT-SHARE%20IDEAS%20%26%20BUILD-FF4545?style=for-the-badge&labelColor=10121d"/>
 </div>
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4545,50:A855F7,100:38BDF8&height=4&section=header&animation=twinkling" width="100%" alt="Animated red purple blue neon footer divider"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=15&duration=2300&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=THINK+DEEPLY.;BUILD+CAREFULLY.;KEEP+MOVING+FORWARD." alt="Animated SVG developer motto"/>
+</div>
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
