@@ -174,6 +174,24 @@ Turning concepts into working prototypes and documenting the journey.
   <img src="assets/neon-pulse-divider.svg" width="92%" alt="Animated neon section divider"/>
 </div>
 
+## 🧠 COMPUTER VISION WORKFLOW
+
+```text
+Camera Input
+    ↓
+Face Detection & Alignment
+    ↓
+ArcFace Feature Embedding
+    ↓
+Identity Matching
+    ↓
+Pass / Route / Status Checks
+    ↓
+Verification Result
+```
+
+*The workflow is a high-level view of the SmartBusFaceRecognition project; individual checks depend on the configured application logic.*
+
 ## 🔁 MY PROJECT BUILD CYCLE
 
 <div align="center">
