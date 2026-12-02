@@ -368,6 +368,16 @@ When building intelligent applications, I aim to consider more than whether a mo
 
 I believe consistent practice, thoughtful experimentation, and learning from mistakes are key to becoming a better developer.
 
+## 🧭 DEVELOPMENT PRINCIPLES
+
+<div align="center">
+<img src="https://img.shields.io/badge/CLARITY-FIRST-FF4545?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/SMALL-ITERATIONS-38BDF8?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/REAL-WORLD-22C55E?style=for-the-badge&labelColor=10121d"/>
+</div>
+
+I prefer practical progress over rushing: understand the requirement, build a focused version, validate it, document what changed, and then move to the next improvement.
+
 ## 🎯 NEXT MISSIONS
 
 - [ ] Keep improving Python and problem-solving fundamentals
