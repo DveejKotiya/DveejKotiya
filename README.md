@@ -238,6 +238,19 @@ A project direction focused on using face recognition and verification checks to
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:10121d,100:FF4545&height=4&section=header" width="100%" alt="Blue and red SVG tech pulse"/>
 </div>
 
+## 🧪 BUILD & TEST MINDSET
+
+- **Start with a small test:** verify one feature before combining modules.
+- **Check edge cases:** include unknown inputs and invalid states.
+- **Keep results traceable:** make outputs understandable and repeatable.
+- **Refine responsibly:** improve accuracy, usability, and maintainability together.
+
+<div align="center">
+<img src="https://img.shields.io/badge/TEST-EARLY-FF4545?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/DEBUG-CALMLY-38BDF8?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/IMPROVE-CONTINUOUSLY-22C55E?style=for-the-badge&labelColor=10121d"/>
+</div>
+
 ## 🧰 TECH TOOLKIT
 
 <div align="center">
