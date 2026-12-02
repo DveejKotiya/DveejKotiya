@@ -193,6 +193,20 @@ Turning concepts into working prototypes and documenting the journey.
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=15&duration=2300&pause=750&color=FF4545&center=true&vCenter=true&width=620&lines=CREATING+WITH+PURPOSE;EXPERIMENTING+WITH+AI;TURNING+IDEAS+INTO+IMPACT" alt="Animated SVG creator mission"/>
 </div>
 
+## 🚌 SMART BUS AI — SYSTEM SNAPSHOT
+
+<div align="center">
+<img src="https://img.shields.io/badge/INPUT-LIVE%20CAMERA-FF4545?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/ENGINE-ARCFACE%20%2B%20INSIGHTFACE-38BDF8?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/OUTPUT-PASS%20VERIFICATION-22C55E?style=for-the-badge&labelColor=10121d"/>
+</div>
+
+A project direction focused on using face recognition and verification checks to make student bus-entry workflows more efficient. The implementation uses a pretrained InsightFace model rather than training a new recognition network.
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4545,50:7C3AED,100:38BDF8&height=3&section=header" width="100%" alt="Neon system flow divider"/>
+</div>
+
 ## 🔬 CURRENT EXPLORATION
 
 <div align="center">
