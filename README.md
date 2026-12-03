@@ -281,6 +281,14 @@ The project uses a pretrained InsightFace **buffalo_sc** model with ArcFace-base
 <img src="https://img.shields.io/badge/IMPROVE-CONTINUOUSLY-22C55E?style=for-the-badge&labelColor=10121d"/>
 </div>
 
+## 🛠️ TOOLS IN MY WORKFLOW
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,opencv,git,github,vscode&perline=5&theme=dark" alt="Python, OpenCV, Git, GitHub and Visual Studio Code"/>
+</div>
+
+I use development tools to write code, inspect results, track changes, and keep project work organized. The exact tools vary with each project's requirements.
+
 ## 🧰 TECH TOOLKIT
 
 <div align="center">
