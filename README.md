@@ -82,6 +82,16 @@ I enjoy collaborating, sharing ideas, and learning by building — one practical
   <img src="assets/neon-pulse-divider.svg" width="92%" alt="Animated neon section divider"/>
 </div>
 
+## 🎯 MY DEVELOPER MISSION
+
+<div align="center">
+<img src="https://img.shields.io/badge/EXPLORE-NEW%20IDEAS-FF4545?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/BUILD-PRACTICAL%20SOLUTIONS-38BDF8?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/GROW-ONE%20PROJECT%20AT%20A%20TIME-A855F7?style=for-the-badge&labelColor=10121d"/>
+</div>
+
+My goal is to turn what I learn into useful, understandable software while steadily improving my problem-solving and engineering skills.
+
 ## ⚡ WHAT I'M FOCUSED ON
 
 <div align="center">
