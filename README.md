@@ -467,6 +467,11 @@ Have an interesting idea, a learning resource, or a project worth building toget
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=15&duration=2300&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=THINK+DEEPLY.;BUILD+CAREFULLY.;KEEP+MOVING+FORWARD." alt="Animated SVG developer motto"/>
 </div>
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4545,50:7C3AED,100:38BDF8&height=5&section=header&animation=twinkling" width="100%" alt="Animated neon profile closing divider"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=15&duration=2400&pause=850&color=38BDF8&center=true&vCenter=true&width=660&lines=STAY+CURIOUS.;BUILD+WITH+PURPOSE.;MAKE+THE+NEXT+VERSION+BETTER." alt="Animated SVG profile sign-off"/>
+</div>
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
