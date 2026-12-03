@@ -245,6 +245,16 @@ A project direction focused on using face recognition and verification checks to
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4545,50:7C3AED,100:38BDF8&height=3&section=header" width="100%" alt="Neon system flow divider"/>
 </div>
 
+## 🚌 SMARTBUSFACERECOGNITION — TECHNOLOGY NOTES
+
+<div align="center">
+<img src="https://img.shields.io/badge/RECOGNITION-ARCFACE-FF4545?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/MODEL-INSIGHTFACE%20BUFFALO_SC-38BDF8?style=for-the-badge&labelColor=10121d"/>
+<img src="https://img.shields.io/badge/VISION-OPENCV-A855F7?style=for-the-badge&labelColor=10121d"/>
+</div>
+
+The project uses a pretrained InsightFace **buffalo_sc** model with ArcFace-based recognition. The focus is on face enrollment, feature extraction, matching, and application-level verification rather than training a new recognition network.
+
 ## 🔬 CURRENT EXPLORATION
 
 <div align="center">
