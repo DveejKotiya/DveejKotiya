@@ -339,6 +339,14 @@ I use development tools to write code, inspect results, track changes, and keep 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=2100&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=CODE+%7C+LEARN+%7C+REPEAT;SMALL+STEPS%2C+REAL+PROGRESS;BUILDING+THE+NEXT+VERSION..." alt="Animated SVG developer progress ticker"/>
 </div>
 
+## 📈 PROGRESS THROUGH PRACTICE
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2300&pause=800&color=FF4545&center=true&vCenter=true&width=650&lines=LEARN+A+CONCEPT.;APPLY+IT+IN+CODE.;REVIEW+THE+RESULT.;REPEAT+AND+IMPROVE." alt="Animated learning progress steps"/>
+</div>
+
+I measure progress by the concepts I understand, the problems I can solve, and the improvements I can make to working projects.
+
 ## 📊 GITHUB DASHBOARD
 
 <div align="center">
