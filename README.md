@@ -443,6 +443,13 @@ I prefer practical progress over rushing: understand the requirement, build a fo
   <img src="https://img.shields.io/badge/THANKS%20FOR%20VISITING-KEEP%20BUILDING-FF4545?style=for-the-badge&labelColor=10121d"/>
 </div>
 
+## 🌱 IDEAS I'M EXCITED TO EXPLORE
+
+- Practical AI and machine-learning applications
+- Computer vision and intelligent automation
+- Useful tools that simplify everyday workflows
+- Clean interfaces connected to reliable software logic
+
 ## 🤝 LET'S COLLABORATE
 
 Have an interesting idea, a learning resource, or a project worth building together? I'm open to exchanging knowledge, discussing practical AI/ML ideas, and learning from other developers.
