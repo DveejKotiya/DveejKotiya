@@ -316,6 +316,14 @@ I use development tools to write code, inspect results, track changes, and keep 
 | Computer Vision | Explore detection, embeddings, and recognition workflows |
 | Software Development | Improve project structure, testing, and documentation |
 
+## 📌 WHAT I VALUE IN A PROJECT
+
+- **Usefulness:** solve a clear problem or demonstrate a meaningful concept.
+- **Clarity:** keep the code and documentation understandable.
+- **Reliability:** test features instead of assuming they work.
+- **Maintainability:** organize components so future changes are manageable.
+- **Honesty:** communicate what is implemented and what is still planned.
+
 ## 🧩 SKILLS IN PROGRESS
 
 <div align="center">
