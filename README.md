@@ -130,6 +130,16 @@ Turning concepts into working prototypes and documenting the journey.
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4545,50:7C3AED,100:38BDF8&height=3&section=header&reversal=true" width="100%" alt="Red purple blue SVG energy line"/>
 </div>
 
+## 🧩 PROJECT DESIGN APPROACH
+
+I approach a project by separating its requirements into manageable parts:
+
+1. Define the problem and expected outcome.
+2. Identify the data, tools, and components required.
+3. Build a small working version.
+4. Test normal cases and edge cases.
+5. Document limitations and plan improvements.
+
 ## 🚀 FEATURED BUILDS
 
 <div align="center">
