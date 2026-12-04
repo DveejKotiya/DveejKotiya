@@ -472,6 +472,14 @@ Have an interesting idea, a learning resource, or a project worth building toget
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=15&duration=2400&pause=850&color=38BDF8&center=true&vCenter=true&width=660&lines=STAY+CURIOUS.;BUILD+WITH+PURPOSE.;MAKE+THE+NEXT+VERSION+BETTER." alt="Animated SVG profile sign-off"/>
 </div>
 
+## 🚌 SMARTBUS PASSENGER VERIFICATION FLOW
+
+For my SmartBusFaceRecognition project, the intended verification journey is:
+
+`Camera Input → Face Detection → Face Embedding → Identity Match → Pass Checks → Boarding Decision`
+
+Each stage has a focused responsibility, making the system easier to test, explain, and improve.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
