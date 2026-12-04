@@ -487,6 +487,18 @@ Each stage has a focused responsibility, making the system easier to test, expla
 - ** buffalo_sc:** the pretrained model package selected for feature extraction and recognition.
 - **Inference-first approach:** the project uses a pretrained model rather than training a new neural network from scratch.
 
+## 🧪 VERIFICATION SCENARIOS
+
+I use clear test cases to think through both successful and unsuccessful boarding decisions:
+
+- Recognized passenger with an active, matching pass
+- Expired pass
+- Pass assigned to a different route or bus
+- Unknown face or low-confidence match
+- Repeated scan within the duplicate-prevention window
+
+Testing these paths helps make the result more dependable than checking only the happy path.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
