@@ -543,6 +543,16 @@ Before presenting a project, I try to verify:
 - Core features work with more than one test case.
 - Results are understandable to someone seeing the project for the first time.
 
+## 🚀 NEXT STEPS FOR SMARTBUS
+
+The next improvements I want to explore include:
+
+- More systematic testing under different lighting conditions
+- Clear feedback for low-confidence recognition
+- Stronger liveness and duplicate-scan handling
+- Better logs for reviewing verification outcomes
+- A simple, accessible interface for operators
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
