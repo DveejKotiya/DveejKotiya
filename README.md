@@ -509,6 +509,18 @@ For projects that process face data, responsible handling matters:
 - Provide a way to correct or remove outdated records.
 - Avoid treating a similarity score as unquestionable proof of identity.
 
+## 🧩 BUILDING RELIABLE FEATURES
+
+My development checklist for a new feature:
+
+1. Define the expected input and output.
+2. Identify normal cases and failure cases.
+3. Implement one small, testable component.
+4. Try realistic inputs, including edge cases.
+5. Document limitations and next improvements.
+
+This keeps development understandable and makes debugging more systematic.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
