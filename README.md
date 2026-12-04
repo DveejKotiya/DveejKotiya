@@ -521,6 +521,18 @@ My development checklist for a new feature:
 
 This keeps development understandable and makes debugging more systematic.
 
+## 👁️ TOOLS AROUND COMPUTER VISION
+
+My computer-vision learning and project work brings together tools with different roles:
+
+- **Python** for application logic
+- **OpenCV** for camera and image handling
+- **InsightFace** for face analysis and embeddings
+- **FAISS** for efficient similarity search
+- **SQLite** for structured local records
+
+I focus on understanding how each component contributes to the complete workflow.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
