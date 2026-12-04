@@ -533,6 +533,16 @@ My computer-vision learning and project work brings together tools with differen
 
 I focus on understanding how each component contributes to the complete workflow.
 
+## 🎬 WHAT I TEST BEFORE A DEMO
+
+Before presenting a project, I try to verify:
+
+- The application starts from a clean setup.
+- Camera or other input devices are detected correctly.
+- Missing or invalid input produces a useful message.
+- Core features work with more than one test case.
+- Results are understandable to someone seeing the project for the first time.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
