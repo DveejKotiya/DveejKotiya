@@ -499,6 +499,16 @@ I use clear test cases to think through both successful and unsuccessful boardin
 
 Testing these paths helps make the result more dependable than checking only the happy path.
 
+## 🔒 DATA HANDLING IN PRACTICE
+
+For projects that process face data, responsible handling matters:
+
+- Enroll only with appropriate permission and a clear purpose.
+- Store only the information needed for the application.
+- Restrict access to enrollment records and embeddings.
+- Provide a way to correct or remove outdated records.
+- Avoid treating a similarity score as unquestionable proof of identity.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
