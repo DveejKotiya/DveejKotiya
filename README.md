@@ -589,6 +589,10 @@ When something does not work, I try to:
 
 Clear documentation makes a project easier to understand, run, test, and maintain. I aim to explain the purpose, setup steps, important components, expected behavior, and known limitations of my work.
 
+## 🌱 GROWING AS A DEVELOPER
+
+I am working toward becoming a stronger developer through regular practice, careful experimentation, and feedback. My focus is on building solid fundamentals while applying them to practical software and AI projects.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
