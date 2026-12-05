@@ -575,6 +575,16 @@ I am interested in exploring how images and camera input can be converted into u
 
 An AI feature should be useful beyond a successful demo. I try to consider input quality, edge cases, response time, understandable outputs, and what should happen when a model is uncertain.
 
+## 🛠️ MY DEBUGGING ROUTINE
+
+When something does not work, I try to:
+
+1. Reproduce the issue consistently.
+2. Read the error and identify the failing component.
+3. Check assumptions about inputs and configuration.
+4. Test a focused fix.
+5. Re-run the relevant cases and record what I learned.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
