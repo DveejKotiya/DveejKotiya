@@ -593,6 +593,14 @@ Clear documentation makes a project easier to understand, run, test, and maintai
 
 I am working toward becoming a stronger developer through regular practice, careful experimentation, and feedback. My focus is on building solid fundamentals while applying them to practical software and AI projects.
 
+## ⚡ A SMALL STEP EVERY DAY
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=2200&pause=800&color=FF4545&center=true&vCenter=true&width=620&lines=LEARN+SOMETHING+NEW.;BUILD+SOMETHING+USEFUL.;MAKE+TOMORROW+BETTER." alt="Animated daily progress motto"/>
+</div>
+
+Progress comes from consistent effort: one concept understood, one bug fixed, and one improvement delivered at a time.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
