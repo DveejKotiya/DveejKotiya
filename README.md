@@ -585,6 +585,10 @@ When something does not work, I try to:
 4. Test a focused fix.
 5. Re-run the relevant cases and record what I learned.
 
+## 📝 WHY DOCUMENTATION MATTERS
+
+Clear documentation makes a project easier to understand, run, test, and maintain. I aim to explain the purpose, setup steps, important components, expected behavior, and known limitations of my work.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
