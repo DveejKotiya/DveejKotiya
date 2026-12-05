@@ -553,6 +553,10 @@ The next improvements I want to explore include:
 - Better logs for reviewing verification outcomes
 - A simple, accessible interface for operators
 
+## 📚 LEARNING THROUGH PROJECTS
+
+I learn best by turning concepts into small working experiments. Each project gives me a chance to practice problem-solving, understand trade-offs, and connect theory with implementation.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
