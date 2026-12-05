@@ -567,6 +567,10 @@ My usual path from an idea to a working feature:
 - Build and test each part.
 - Review feedback and improve the result.
 
+## 📷 COMPUTER VISION EXPERIMENTS
+
+I am interested in exploring how images and camera input can be converted into useful application features. I focus on understanding the complete pipeline: input handling, detection, feature extraction, matching, and clear result presentation.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
