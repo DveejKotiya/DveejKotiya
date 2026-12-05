@@ -571,6 +571,10 @@ My usual path from an idea to a working feature:
 
 I am interested in exploring how images and camera input can be converted into useful application features. I focus on understanding the complete pipeline: input handling, detection, feature extraction, matching, and clear result presentation.
 
+## 🤖 A PRACTICAL AI MINDSET
+
+An AI feature should be useful beyond a successful demo. I try to consider input quality, edge cases, response time, understandable outputs, and what should happen when a model is uncertain.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
