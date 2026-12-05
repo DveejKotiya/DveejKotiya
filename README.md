@@ -557,6 +557,16 @@ The next improvements I want to explore include:
 
 I learn best by turning concepts into small working experiments. Each project gives me a chance to practice problem-solving, understand trade-offs, and connect theory with implementation.
 
+## 💡 FROM IDEA TO IMPLEMENTATION
+
+My usual path from an idea to a working feature:
+
+- Identify the real problem.
+- Break the solution into manageable tasks.
+- Choose tools that fit the requirements.
+- Build and test each part.
+- Review feedback and improve the result.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
