@@ -601,6 +601,10 @@ I am working toward becoming a stronger developer through regular practice, care
 
 Progress comes from consistent effort: one concept understood, one bug fixed, and one improvement delivered at a time.
 
+## 🏗️ PROJECT ARCHITECTURE THINKING
+
+I try to keep applications understandable by separating responsibilities into focused components. Clear boundaries make it easier to test individual parts, trace issues, and improve the system without changing everything at once.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
