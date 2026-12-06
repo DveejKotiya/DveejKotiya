@@ -635,6 +635,10 @@ Reliable applications need organized data handling. I focus on understanding how
 
 A useful application should communicate clearly. I aim for interfaces that make the current state visible, provide helpful feedback, explain errors, and guide users toward the next action.
 
+## 🧪 TESTING EDGE CASES
+
+I try to test more than the ideal scenario. Empty inputs, invalid values, repeated actions, unavailable resources, and unexpected conditions can reveal important weaknesses before a project is shared.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
