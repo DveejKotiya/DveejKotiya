@@ -613,6 +613,16 @@ A typical vision workflow I explore follows these stages:
 
 Understanding each stage helps me identify where input quality, performance, or matching errors can affect the final output.
 
+## 📐 AI PROJECT EVALUATION
+
+When evaluating an AI feature, I look beyond whether it returns an answer:
+
+- Does it handle expected inputs?
+- What happens with unclear or poor-quality input?
+- Are results consistent across repeated tests?
+- Can users understand uncertain outcomes?
+- Are limitations documented clearly?
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
