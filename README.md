@@ -639,6 +639,14 @@ A useful application should communicate clearly. I aim for interfaces that make 
 
 I try to test more than the ideal scenario. Empty inputs, invalid values, repeated actions, unavailable resources, and unexpected conditions can reveal important weaknesses before a project is shared.
 
+## ⚡ BUILD · LEARN · IMPROVE
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=2200&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=TURN+IDEAS+INTO+PROJECTS.;TURN+ERRORS+INTO+LESSONS.;TURN+LESSONS+INTO+PROGRESS." alt="Animated build learn improve motto"/>
+</div>
+
+Every project is an opportunity to practice, reflect, and make the next version stronger.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
