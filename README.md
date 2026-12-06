@@ -631,6 +631,10 @@ I continue strengthening Python through practical exercises involving data struc
 
 Reliable applications need organized data handling. I focus on understanding how records are created, validated, stored, retrieved, and updated, while keeping data access structured and easy to maintain.
 
+## 🖥️ INTERFACE AND USER FEEDBACK
+
+A useful application should communicate clearly. I aim for interfaces that make the current state visible, provide helpful feedback, explain errors, and guide users toward the next action.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
