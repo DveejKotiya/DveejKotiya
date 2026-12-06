@@ -627,6 +627,10 @@ When evaluating an AI feature, I look beyond whether it returns an answer:
 
 I continue strengthening Python through practical exercises involving data structures, functions, object-oriented programming, file handling, database operations, and libraries used in data and AI applications.
 
+## 🗄️ DATABASE AND DATA FLOW
+
+Reliable applications need organized data handling. I focus on understanding how records are created, validated, stored, retrieved, and updated, while keeping data access structured and easy to maintain.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
