@@ -605,6 +605,14 @@ Progress comes from consistent effort: one concept understood, one bug fixed, an
 
 I try to keep applications understandable by separating responsibilities into focused components. Clear boundaries make it easier to test individual parts, trace issues, and improve the system without changing everything at once.
 
+## 🔍 COMPUTER VISION PIPELINE
+
+A typical vision workflow I explore follows these stages:
+
+`Capture → Preprocess → Detect → Extract Features → Compare → Present Result`
+
+Understanding each stage helps me identify where input quality, performance, or matching errors can affect the final output.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
