@@ -623,6 +623,10 @@ When evaluating an AI feature, I look beyond whether it returns an answer:
 - Can users understand uncertain outcomes?
 - Are limitations documented clearly?
 
+## 🐍 PYTHON PRACTICE FOCUS
+
+I continue strengthening Python through practical exercises involving data structures, functions, object-oriented programming, file handling, database operations, and libraries used in data and AI applications.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
