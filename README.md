@@ -675,6 +675,10 @@ I keep practicing how lists, tuples, dictionaries, sets, and other data structur
 
 A project should be straightforward to set up on another machine. I aim to keep dependencies documented, configuration understandable, and setup instructions clear so that someone else can reproduce the basic workflow.
 
+## 🛡️ RESPONSIBLE MODEL OUTPUTS
+
+Model outputs should be treated with appropriate care. I aim to communicate uncertainty, validate important decisions with application rules, and provide a safe fallback when the system cannot make a reliable match.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
