@@ -671,6 +671,10 @@ The workflow combines pretrained recognition models with application-level check
 
 I keep practicing how lists, tuples, dictionaries, sets, and other data structures help organize information. Choosing a suitable structure makes code easier to read and can simplify common operations.
 
+## ⚙️ PROJECT SETUP AND REPRODUCIBILITY
+
+A project should be straightforward to set up on another machine. I aim to keep dependencies documented, configuration understandable, and setup instructions clear so that someone else can reproduce the basic workflow.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
