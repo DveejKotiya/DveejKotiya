@@ -679,6 +679,14 @@ A project should be straightforward to set up on another machine. I aim to keep 
 
 Model outputs should be treated with appropriate care. I aim to communicate uncertainty, validate important decisions with application rules, and provide a safe fallback when the system cannot make a reliable match.
 
+## 🔁 CONTINUOUS IMPROVEMENT LOOP
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=2100&pause=750&color=A855F7&center=true&vCenter=true&width=640&lines=OBSERVE.;UNDERSTAND.;IMPLEMENT.;TEST.;IMPROVE." alt="Animated continuous improvement steps"/>
+</div>
+
+I use feedback and test results to decide what to improve next, rather than adding features without a clear purpose.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
