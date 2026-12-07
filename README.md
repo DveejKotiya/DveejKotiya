@@ -659,6 +659,14 @@ In my SmartBusFaceRecognition project, the recognition flow is organized around 
 
 The workflow combines pretrained recognition models with application-level checks to support a clear boarding decision.
 
+## 💻 READABLE CODE PRACTICES
+
+- Use meaningful names for variables, functions, and files.
+- Keep functions focused on one responsibility.
+- Avoid repeating logic when a reusable helper is clearer.
+- Handle errors close to where they occur.
+- Write comments to explain important decisions, not obvious syntax.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
