@@ -647,6 +647,10 @@ I try to test more than the ideal scenario. Empty inputs, invalid values, repeat
 
 Every project is an opportunity to practice, reflect, and make the next version stronger.
 
+## 🎯 PROJECT GOALS AND SCOPE
+
+Before adding a feature, I try to define what problem it solves, who will use it, and what a successful result should look like. A clear scope helps keep projects focused and makes progress easier to measure.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
