@@ -687,6 +687,10 @@ Model outputs should be treated with appropriate care. I aim to communicate unce
 
 I use feedback and test results to decide what to improve next, rather than adding features without a clear purpose.
 
+## ✨ CURIOSITY IN ACTION
+
+I enjoy exploring how software concepts connect with real applications. Whether I am learning a new Python concept, testing a computer-vision workflow, or refining a user interface, I want each experiment to teach me something useful.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
