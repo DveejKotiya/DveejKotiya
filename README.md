@@ -667,6 +667,10 @@ The workflow combines pretrained recognition models with application-level check
 - Handle errors close to where they occur.
 - Write comments to explain important decisions, not obvious syntax.
 
+## 🧱 LEARNING DATA STRUCTURES
+
+I keep practicing how lists, tuples, dictionaries, sets, and other data structures help organize information. Choosing a suitable structure makes code easier to read and can simplify common operations.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
