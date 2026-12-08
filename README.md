@@ -751,6 +751,14 @@ When improving a feature, I consider whether it is responsive enough for its int
 
 Explaining a project or concept helps me check my own understanding. I value clear READMEs, diagrams, examples, and constructive discussions that make technical ideas easier for others to follow.
 
+## 🌌 KEEP MOVING FORWARD
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=15&duration=2200&pause=800&color=FF4545&center=true&vCenter=true&width=640&lines=STAY+FOCUSED.;STAY+CURIOUS.;KEEP+BUILDING." alt="Animated developer encouragement"/>
+</div>
+
+Every improvement starts with a clear next step. I will keep learning, building, testing, and refining one project at a time.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
