@@ -747,6 +747,10 @@ A reliable application should handle unexpected situations gracefully. I aim to 
 
 When improving a feature, I consider whether it is responsive enough for its intended use, whether resource requirements are reasonable, and whether the added complexity provides a meaningful benefit.
 
+## 🤝 SHARING WHAT I LEARN
+
+Explaining a project or concept helps me check my own understanding. I value clear READMEs, diagrams, examples, and constructive discussions that make technical ideas easier for others to follow.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
