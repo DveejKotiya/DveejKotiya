@@ -713,6 +713,18 @@ For SmartBusFaceRecognition, I use a pretrained InsightFace `buffalo_sc` model w
 
 I am learning to think about how individual components work together as a complete system. I pay attention to data flow, component responsibilities, dependencies, and how failures in one stage can affect the overall experience.
 
+## 🚌 SMARTBUS DECISION STAGES
+
+The SmartBus project separates recognition from pass validation:
+
+1. Capture and analyze the face.
+2. Compare its embedding with enrolled passenger records.
+3. Identify the best match only when confidence is sufficient.
+4. Check pass validity and route information.
+5. Return a clear boarding status.
+
+Keeping these stages distinct makes the workflow easier to test and explain.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
