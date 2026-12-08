@@ -691,6 +691,10 @@ I use feedback and test results to decide what to improve next, rather than addi
 
 I enjoy exploring how software concepts connect with real applications. Whether I am learning a new Python concept, testing a computer-vision workflow, or refining a user interface, I want each experiment to teach me something useful.
 
+## 🗺️ PROJECT PLANNING NOTES
+
+I like to start with a clear problem statement, a realistic first version, and a short list of measurable goals. Breaking a large idea into smaller milestones makes it easier to build steadily and review progress.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
