@@ -739,6 +739,10 @@ I aim to keep repositories useful to both contributors and visitors:
 
 Small experiments help me understand a concept before using it in a larger application. I try different inputs, observe the output, compare approaches, and write down what the results teach me.
 
+## 🚦 APPLICATION ERROR HANDLING
+
+A reliable application should handle unexpected situations gracefully. I aim to validate inputs, catch expected failures, show useful messages, and avoid presenting incomplete or uncertain results as successful outcomes.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
