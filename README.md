@@ -725,6 +725,16 @@ The SmartBus project separates recognition from pass validation:
 
 Keeping these stages distinct makes the workflow easier to test and explain.
 
+## 🗂️ CLEAN REPOSITORY HABITS
+
+I aim to keep repositories useful to both contributors and visitors:
+
+- Use clear folder and file names.
+- Keep setup instructions up to date.
+- Exclude generated files and local secrets.
+- Explain the purpose of important modules.
+- Make changes in focused, understandable commits.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
