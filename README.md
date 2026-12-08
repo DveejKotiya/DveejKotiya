@@ -735,6 +735,10 @@ I aim to keep repositories useful to both contributors and visitors:
 - Explain the purpose of important modules.
 - Make changes in focused, understandable commits.
 
+## 🧪 LEARNING THROUGH EXPERIMENTATION
+
+Small experiments help me understand a concept before using it in a larger application. I try different inputs, observe the output, compare approaches, and write down what the results teach me.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
