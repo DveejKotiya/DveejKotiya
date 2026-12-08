@@ -709,6 +709,10 @@ The SmartBusFaceRecognition project brings together several focused parts:
 
 For SmartBusFaceRecognition, I use a pretrained InsightFace `buffalo_sc` model with ArcFace-based recognition. The project focuses on passenger enrollment, feature extraction, matching, and application-level verification rather than training a new neural network from scratch.
 
+## 🧭 SYSTEM DESIGN LEARNING
+
+I am learning to think about how individual components work together as a complete system. I pay attention to data flow, component responsibilities, dependencies, and how failures in one stage can affect the overall experience.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
