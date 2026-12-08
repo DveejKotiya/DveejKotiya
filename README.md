@@ -705,6 +705,10 @@ The SmartBusFaceRecognition project brings together several focused parts:
 - Passenger and pass-record checks
 - A clear verification result for the boarding workflow
 
+## 🧠 MODEL INFERENCE, NOT MODEL TRAINING
+
+For SmartBusFaceRecognition, I use a pretrained InsightFace `buffalo_sc` model with ArcFace-based recognition. The project focuses on passenger enrollment, feature extraction, matching, and application-level verification rather than training a new neural network from scratch.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
