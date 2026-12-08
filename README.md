@@ -695,6 +695,16 @@ I enjoy exploring how software concepts connect with real applications. Whether 
 
 I like to start with a clear problem statement, a realistic first version, and a short list of measurable goals. Breaking a large idea into smaller milestones makes it easier to build steadily and review progress.
 
+## 🚍 SMARTBUS SYSTEM COMPONENTS
+
+The SmartBusFaceRecognition project brings together several focused parts:
+
+- Camera input and image handling with OpenCV
+- Face analysis and feature extraction with pretrained InsightFace
+- Similarity search over enrolled embeddings
+- Passenger and pass-record checks
+- A clear verification result for the boarding workflow
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
