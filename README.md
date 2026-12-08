@@ -743,6 +743,10 @@ Small experiments help me understand a concept before using it in a larger appli
 
 A reliable application should handle unexpected situations gracefully. I aim to validate inputs, catch expected failures, show useful messages, and avoid presenting incomplete or uncertain results as successful outcomes.
 
+## ⚡ PERFORMANCE AND PRACTICALITY
+
+When improving a feature, I consider whether it is responsive enough for its intended use, whether resource requirements are reasonable, and whether the added complexity provides a meaningful benefit.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
