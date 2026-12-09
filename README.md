@@ -787,6 +787,10 @@ Small, focused commits make project history easier to review. Descriptive commit
 
 A useful test should be repeatable. I aim to document its inputs, expected result, and relevant environment so that a bug or improvement can be checked consistently over time.
 
+### 📊 EVALUATING MATCH THRESHOLDS
+
+For similarity-based recognition, a threshold affects the balance between false matches and missed matches. I want to evaluate thresholds against representative validation examples rather than choosing a value based only on a single successful demo.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
