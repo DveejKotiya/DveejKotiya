@@ -767,6 +767,10 @@ I aim to define clear inputs and outputs between modules. A predictable interfac
 
 Project settings such as file locations, thresholds, and environment-specific values should be easy to locate and adjust. Keeping configuration separate from core logic makes experiments safer and deployments easier to maintain.
 
+### 🔎 OBSERVABILITY AND DEBUGGING
+
+Useful logs should help explain what happened without exposing private data. I want to record meaningful events, errors, and timings so that problems can be investigated with evidence instead of guesswork.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
