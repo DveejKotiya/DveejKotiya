@@ -771,6 +771,10 @@ Project settings such as file locations, thresholds, and environment-specific va
 
 Useful logs should help explain what happened without exposing private data. I want to record meaningful events, errors, and timings so that problems can be investigated with evidence instead of guesswork.
 
+### 🧾 VALIDATE AT THE BOUNDARIES
+
+Inputs should be checked when they enter a system: verify required fields, expected formats, and valid ranges before processing. Early validation helps prevent confusing errors deeper in the workflow.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
