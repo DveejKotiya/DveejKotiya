@@ -779,6 +779,10 @@ Inputs should be checked when they enter a system: verify required fields, expec
 
 I want interfaces to remain understandable and usable for different people. Clear labels, readable contrast, keyboard-friendly controls, and helpful error messages are important parts of a polished application.
 
+### 🌿 VERSION CONTROL WITH PURPOSE
+
+Small, focused commits make project history easier to review. Descriptive commit messages should explain the intent of a change, while branches and reviews can help isolate work before it becomes part of the main codebase.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
