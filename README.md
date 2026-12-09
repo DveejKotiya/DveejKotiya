@@ -759,6 +759,10 @@ Explaining a project or concept helps me check my own understanding. I value cle
 
 Every improvement starts with a clear next step. I will keep learning, building, testing, and refining one project at a time.
 
+### 🔌 INTERFACES BETWEEN COMPONENTS
+
+I aim to define clear inputs and outputs between modules. A predictable interface makes components easier to replace, test independently, and connect without spreading implementation details across the application.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
