@@ -775,6 +775,10 @@ Useful logs should help explain what happened without exposing private data. I w
 
 Inputs should be checked when they enter a system: verify required fields, expected formats, and valid ranges before processing. Early validation helps prevent confusing errors deeper in the workflow.
 
+### ♿ ACCESSIBLE USER EXPERIENCES
+
+I want interfaces to remain understandable and usable for different people. Clear labels, readable contrast, keyboard-friendly controls, and helpful error messages are important parts of a polished application.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
