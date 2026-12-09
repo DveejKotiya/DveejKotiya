@@ -763,6 +763,10 @@ Every improvement starts with a clear next step. I will keep learning, building,
 
 I aim to define clear inputs and outputs between modules. A predictable interface makes components easier to replace, test independently, and connect without spreading implementation details across the application.
 
+### ⚙️ CONFIGURATION OVER HARDCODING
+
+Project settings such as file locations, thresholds, and environment-specific values should be easy to locate and adjust. Keeping configuration separate from core logic makes experiments safer and deployments easier to maintain.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
