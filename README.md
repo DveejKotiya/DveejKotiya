@@ -783,6 +783,10 @@ I want interfaces to remain understandable and usable for different people. Clea
 
 Small, focused commits make project history easier to review. Descriptive commit messages should explain the intent of a change, while branches and reviews can help isolate work before it becomes part of the main codebase.
 
+### 🧪 REPRODUCIBLE TESTING
+
+A useful test should be repeatable. I aim to document its inputs, expected result, and relevant environment so that a bug or improvement can be checked consistently over time.
+
 ## 🌐 CONNECT
 
 <div align="center" id="connect">
