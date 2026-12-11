@@ -210,6 +210,8 @@ ArcFace Feature Embedding
 FAISS Similarity Search
     ↓
 Identity Matching
+
+A similarity result is a signal, not an unconditional guarantee. The application should use a validated threshold and handle uncertain matches safely.
     ↓
 Pass / Route / Status Checks
     ↓
