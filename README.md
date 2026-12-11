@@ -142,6 +142,8 @@ I approach a project by separating its requirements into manageable parts:
 
 Keep modules focused so that individual features can be tested and maintained independently.
 4. Test normal cases and edge cases.
+
+Before a demo, verify the setup from a clean start and check how the application responds when a camera, file, or other required input is unavailable.
 5. Document limitations and plan improvements.
 
 For larger tasks, I also break work into milestones so that progress and unfinished items remain visible.
