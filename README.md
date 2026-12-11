@@ -142,6 +142,8 @@ I approach a project by separating its requirements into manageable parts:
 4. Test normal cases and edge cases.
 5. Document limitations and plan improvements.
 
+For larger tasks, I also break work into milestones so that progress and unfinished items remain visible.
+
 ## 🚀 FEATURED BUILDS
 
 <div align="center">
