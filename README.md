@@ -92,6 +92,8 @@ I enjoy collaborating, sharing ideas, and learning by building — one practical
 
 My goal is to turn what I learn into useful, understandable software while steadily improving my problem-solving and engineering skills.
 
+I measure a project by the problem it solves, how clearly it works, and whether another person can run and understand it.
+
 ## ⚡ WHAT I'M FOCUSED ON
 
 <div align="center">
