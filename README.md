@@ -207,6 +207,8 @@ Face Detection & Alignment
     ↓
 ArcFace Feature Embedding
     ↓
+FAISS Similarity Search
+    ↓
 Identity Matching
     ↓
 Pass / Route / Status Checks
