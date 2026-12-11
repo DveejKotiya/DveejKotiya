@@ -181,6 +181,8 @@ For larger tasks, I also break work into milestones so that progress and unfinis
 
 *Explore the repositories for source code, implementation details, and updates.*
 
+Each project README is the starting point for setup instructions, dependencies, feature descriptions, and known limitations.
+
 <div align="center">
 <a href="https://github.com/DveejKotiya/SmartBusFaceRecognition"><img src="https://img.shields.io/badge/OPEN-SMART%20BUS%20AI-FF4545?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://github.com/DveejKotiya/MyPersonalAI"><img src="https://img.shields.io/badge/OPEN-PERSONAL%20AI-38BDF8?style=for-the-badge&logo=github&logoColor=white"/></a>
