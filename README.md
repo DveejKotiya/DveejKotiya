@@ -214,7 +214,9 @@ Pass / Route / Status Checks
 Verification Result
 ```
 
-*The workflow is a high-level view of the SmartBusFaceRecognition project; individual checks depend on the configured application logic.*
+*The workflow is a high-level view of the SmartBusFaceRecognition project; individual checks depend on the configured application logic.
+
+Passenger enrollment establishes the reference records used during later comparisons, so enrollment quality and record management are important parts of the overall system.*
 
 ## 🔁 MY PROJECT BUILD CYCLE
 
