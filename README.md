@@ -55,6 +55,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2600&pause=900&color=FF4545&center=true&vCenter=true&width=720&lines=CURIOUS+MIND.;CREATIVE+BUILDER.;AI+%26+ML+EXPLORER." alt="Animated SVG identity ribbon"/>
 </div>
 
+<a id="about-me"></a>
+
 ## 🕸️ ABOUT ME
 
 <div align="center">
