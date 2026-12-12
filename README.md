@@ -498,7 +498,7 @@ Each stage has a focused responsibility, making the system easier to test, expla
 
 - **InsightFace:** provides the pretrained face-analysis pipeline used in the project.
 - **ArcFace:** helps create discriminative face embeddings for identity comparison.
-- ** buffalo_sc:** the pretrained model package selected for feature extraction and recognition.
+- **`buffalo_sc`:** the pretrained model package selected for feature extraction and recognition.
 - **Inference-first approach:** the project uses a pretrained model rather than training a new neural network from scratch.
 
 ## 🧪 VERIFICATION SCENARIOS
