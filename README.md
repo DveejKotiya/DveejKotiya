@@ -171,7 +171,6 @@ For larger tasks, I also break work into milestones so that progress and unfinis
 | Project | Overview | Core area |
 |:--|:--|:--|
 | 🚌 **[SmartBusFaceRecognition](https://github.com/DveejKotiya/SmartBusFaceRecognition)** | Face recognition, liveness checks, and automated student bus-pass validation | Python · PyTorch · OpenCV |
-
 | 🤖 **[MyPersonalAI](https://github.com/DveejKotiya/MyPersonalAI)** | Personal AI assistant project | Python · AI |
 | 💧 **[AquaServe](https://github.com/DveejKotiya/AquaServe-sem-6)** | Water-service platform project | JavaScript · Web |
 
