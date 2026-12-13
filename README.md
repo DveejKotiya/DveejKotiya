@@ -70,7 +70,7 @@ Hey, I'm **Dveej Kotiya** — an **MSc student** interested in Artificial Intell
 I like understanding how things work and turning what I learn into practical projects. My approach is simple: explore an idea, break it into smaller problems, build a solution, test it, and keep improving.
 
 - 🎓 MSc student
-- 🧠 Exploring AI, Machine Learning, and computer vision
+- 🧠 Exploring AI, Machine Learning, and computer vision through hands-on projects
 - 💻 Building with Python and modern development tools
 - 🔍 Interested in intelligent systems and real-world problem solving
 - 🌱 Always learning through projects, experimentation, and debugging
