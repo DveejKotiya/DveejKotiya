@@ -86,6 +86,8 @@ I enjoy collaborating, sharing ideas, and learning by building — one practical
 
 ## 🎯 MY DEVELOPER MISSION
 
+> Learn the fundamentals, build useful things, and improve them with every iteration.
+
 <div align="center">
 <img src="https://img.shields.io/badge/EXPLORE-NEW%20IDEAS-FF4545?style=for-the-badge&labelColor=10121d"/>
 <img src="https://img.shields.io/badge/BUILD-PRACTICAL%20SOLUTIONS-38BDF8?style=for-the-badge&labelColor=10121d"/>
