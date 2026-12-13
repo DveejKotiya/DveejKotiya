@@ -746,6 +746,8 @@ Keeping these stages distinct makes the workflow easier to test and explain.
 
 ## 🗂️ CLEAN REPOSITORY HABITS
 
+A clean repository should help visitors understand the project and get started quickly.
+
 I aim to keep repositories useful to both contributors and visitors:
 
 - Use clear folder and file names.
