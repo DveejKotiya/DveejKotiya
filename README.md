@@ -71,7 +71,7 @@ I like understanding how things work and turning what I learn into practical pro
 
 - 🎓 MSc student
 - 🧠 Exploring AI, Machine Learning, and computer vision through hands-on projects
-- 💻 Building with Python and modern development tools
+- 💻 Building with Python, Git, and modern development tools
 - 🔍 Interested in intelligent systems and real-world problem solving
 - 🌱 Always learning through projects, experimentation, and debugging
 - 🔭 **Current focus:** Computer vision, practical AI/ML applications, and stronger software fundamentals
