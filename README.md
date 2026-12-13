@@ -287,6 +287,8 @@ The project uses a pretrained InsightFace **buffalo_sc** model with ArcFace-base
 
 ## 🧪 BUILD & TEST MINDSET
 
+I prefer small, testable changes over adding complexity without a clear benefit.
+
 - **Start with a small test:** verify one feature before combining modules.
 - **Check edge cases:** include unknown inputs and invalid states.
 - **Keep results traceable:** make outputs understandable and repeatable.
