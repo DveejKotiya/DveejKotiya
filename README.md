@@ -9,7 +9,7 @@
 <br/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=2600&pause=900&color=FF4545&center=true&vCenter=true&width=760&lines=MSc+STUDENT+%7C+AI+%26+ML+EXPLORER;Curiosity+drives+me+to+keep+building.;Building+ideas+into+working+projects.;Learn.+Build.+Improve.+Repeat." alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=2600&pause=900&color=FF4545&center=true&vCenter=true&width=760&lines=MSc+STUDENT+%7C+AI+%26+ML+EXPLORER;Curiosity+drives+me+to+keep+building.;Turning+ideas+into+practical+projects.;Learn.+Build.+Improve.+Repeat." alt="Animated introduction"/>
 </a>
 
 <br/><br/>
