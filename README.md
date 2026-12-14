@@ -332,6 +332,8 @@ I use development tools to write code, inspect results, track changes, and keep 
 
 ## 🗺️ LEARNING ROADMAP
 
+I keep my learning practical by connecting new concepts with small experiments and project improvements.
+
 | Area | Current direction |
 |:--|:--|
 | Python | Strengthen fundamentals and write cleaner code |
