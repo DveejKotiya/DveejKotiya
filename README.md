@@ -233,6 +233,8 @@ Passenger enrollment establishes the reference records used during later compari
 
 ## 🔁 MY PROJECT BUILD CYCLE
 
+A repeatable workflow helps me turn a broad idea into smaller tasks that I can build and review.
+
 <div align="center">
 <img src="https://img.shields.io/badge/01%20DISCOVER-FF4545?style=for-the-badge&labelColor=10121d"/>
 <img src="https://img.shields.io/badge/02%20DESIGN-A855F7?style=for-the-badge&labelColor=10121d"/>
