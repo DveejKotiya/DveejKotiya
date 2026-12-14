@@ -343,6 +343,8 @@ I keep my learning practical by connecting new concepts with small experiments a
 
 ## 📌 WHAT I VALUE IN A PROJECT
 
+Good engineering is not only about making a feature work; it is also about making it understandable and dependable.
+
 - **Usefulness:** solve a clear problem or demonstrate a meaningful concept.
 - **Clarity:** keep the code and documentation understandable.
 - **Reliability:** test features instead of assuming they work.
