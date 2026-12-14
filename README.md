@@ -370,6 +370,8 @@ I treat every skill badge as a learning direction, not a claim of mastery.
 
 ## 📈 PROGRESS THROUGH PRACTICE
 
+Consistent practice helps turn unfamiliar concepts into skills I can apply independently.
+
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2300&pause=800&color=FF4545&center=true&vCenter=true&width=650&lines=LEARN+A+CONCEPT.;APPLY+IT+IN+CODE.;REVIEW+THE+RESULT.;REPEAT+AND+IMPROVE." alt="Animated learning progress steps"/>
 </div>
