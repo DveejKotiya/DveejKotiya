@@ -618,6 +618,8 @@ When something does not work, I try to:
 
 ## 📝 WHY DOCUMENTATION MATTERS
 
+I want every project to explain not just what it does, but also how to run it and understand its limitations.
+
 Clear documentation makes a project easier to understand, run, test, and maintain. I aim to explain the purpose, setup steps, important components, expected behavior, and known limitations of my work.
 
 ## 🌱 GROWING AS A DEVELOPER
