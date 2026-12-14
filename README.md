@@ -207,6 +207,8 @@ Each project README is the starting point for setup instructions, dependencies, 
 
 ## 🧠 COMPUTER VISION WORKFLOW
 
+I focus on understanding each stage clearly, from camera input to a useful and explainable result.
+
 ```text
 Camera Input
     ↓
