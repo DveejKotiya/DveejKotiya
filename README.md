@@ -668,6 +668,8 @@ A useful application should communicate clearly. I aim for interfaces that make 
 
 ## 🧪 TESTING EDGE CASES
 
+Checking unusual inputs early helps me find problems before they affect the full application.
+
 I try to test more than the ideal scenario. Empty inputs, invalid values, repeated actions, unavailable resources, and unexpected conditions can reveal important weaknesses before a project is shared.
 
 ## ⚡ BUILD · LEARN · IMPROVE
