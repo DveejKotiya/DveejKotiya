@@ -353,6 +353,8 @@ Good engineering is not only about making a feature work; it is also about makin
 
 ## 🧩 SKILLS IN PROGRESS
 
+I treat every skill badge as a learning direction, not a claim of mastery.
+
 <div align="center">
 <img src="https://img.shields.io/badge/PYTHON-PRACTICING-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/AI%20%26%20ML-EXPLORING-8B5CF6?style=for-the-badge"/>
