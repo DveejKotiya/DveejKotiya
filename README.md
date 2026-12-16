@@ -807,6 +807,9 @@ When improving a feature, I consider whether it is responsive enough for its int
 
 ## 🤝 SHARING WHAT I LEARN
 
+I aim to make technical explanations approachable by using concise examples, clear steps, and honest notes about limitations.
+
+
 Explaining a project or concept helps me check my own understanding. I value clear READMEs, diagrams, examples, and constructive discussions that make technical ideas easier for others to follow.
 
 ## 🌌 KEEP MOVING FORWARD
