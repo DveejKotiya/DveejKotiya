@@ -734,6 +734,9 @@ Model outputs should be treated with appropriate care. I aim to communicate unce
 
 ## 🔁 CONTINUOUS IMPROVEMENT LOOP
 
+After each iteration, I review what worked, what failed, and which change will provide the greatest practical improvement.
+
+
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=2100&pause=750&color=A855F7&center=true&vCenter=true&width=640&lines=OBSERVE.;UNDERSTAND.;IMPLEMENT.;TEST.;IMPROVE." alt="Animated continuous improvement steps"/>
 </div>
