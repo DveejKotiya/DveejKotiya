@@ -138,6 +138,9 @@ Turning concepts into working prototypes and documenting the journey.
 
 ## 🧩 PROJECT DESIGN APPROACH
 
+I start with the simplest version that demonstrates the main idea, then expand it based on testing and feedback.
+
+
 I approach a project by separating its requirements into manageable parts:
 
 1. Define the problem and expected outcome.
