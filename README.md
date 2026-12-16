@@ -352,6 +352,9 @@ I keep my learning practical by connecting new concepts with small experiments a
 
 ## 📌 WHAT I VALUE IN A PROJECT
 
+I also value clear scope: a focused feature that works reliably is more useful than many unfinished features.
+
+
 Good engineering is not only about making a feature work; it is also about making it understandable and dependable.
 
 - **Usefulness:** solve a clear problem or demonstrate a meaningful concept.
