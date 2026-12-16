@@ -338,6 +338,9 @@ I use development tools to write code, inspect results, track changes, and keep 
 
 ## 🗺️ LEARNING ROADMAP
 
+My learning plan is hands-on: study a concept, practice it with a small example, and apply it in a project.
+
+
 I keep my learning practical by connecting new concepts with small experiments and project improvements.
 
 | Area | Current direction |
