@@ -309,6 +309,9 @@ I prefer small, testable changes over adding complexity without a clear benefit.
 
 ## 🛠️ TOOLS IN MY WORKFLOW
 
+My tool choices are guided by the problem: I aim to use dependable tools that keep development practical and maintainable.
+
+
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,opencv,git,github,vscode&perline=5&theme=dark" alt="Python, OpenCV, Git, GitHub and Visual Studio Code"/>
 </div>
