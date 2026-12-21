@@ -68,7 +68,7 @@ I build practical projects while exploring **AI, computer vision, Python, and so
 
 </div>
 
-## 🎯 What I'm Learning
+## 🎯 Currently Learning
 
 - AI & Machine Learning
 - Computer Vision
