@@ -27,7 +27,7 @@
 
 🎓 MSc student | 🤖 AI & Machine Learning explorer | 💻 Developer
 
-I enjoy learning how technology works and turning ideas into practical projects. Currently exploring **AI, computer vision, Python, and software development**.
+I build practical projects while exploring **AI, computer vision, Python, and software development**.
 
 > **“With Great Data Comes Great Responsiblity”**
 
