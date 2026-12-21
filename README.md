@@ -71,10 +71,10 @@ I build practical projects while exploring **AI, computer vision, Python, and so
 
 ## 🎯 What I'm Learning
 
-- Artificial Intelligence & Machine Learning
-- Computer Vision and face recognition
-- Python, problem-solving, and clean coding
-- Building useful applications from ideas
+- AI & Machine Learning
+- Computer Vision
+- Python and problem-solving
+- Building useful applications
 
 ## 🤝 Let's Connect
 
