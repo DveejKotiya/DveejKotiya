@@ -52,13 +52,9 @@ I build practical projects while exploring **AI, computer vision, Python, and so
 
 <div align="center">
 
-**Languages & Development**
+**Languages & Tools**
 
-<img src="https://skillicons.dev/icons?i=python,java,kotlin,html,css,js,git,github,vscode&theme=dark&perline=9" alt="Technology skills"/>
-
-**AI & Tools**
-
-<img src="https://skillicons.dev/icons?i=opencv,mongodb,bootstrap,flutter,androidstudio&theme=dark&perline=5" alt="AI and development tools"/>
+<img src="https://skillicons.dev/icons?i=python,java,kotlin,html,css,js,git,github,opencv,mongodb,flutter&theme=dark&perline=8" alt="Technology skills"/>
 
 </div>
 
