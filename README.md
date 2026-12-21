@@ -79,10 +79,7 @@ I build practical projects while exploring **AI, computer vision, Python, and so
 
 <div align="center">
 
-<a href="https://github.com/DveejKotiya"><img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/dveej-kotiya"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://dveejkotiya-vercel-deploy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF4545?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:dveej.professional@gmail.com"><img src="https://img.shields.io/badge/Email-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+[GitHub](https://github.com/DveejKotiya) · [LinkedIn](https://www.linkedin.com/in/dveej-kotiya) · [Portfolio](https://dveejkotiya-vercel-deploy.vercel.app/) · [Email](mailto:dveej.professional@gmail.com)
 
 <br/><br/>
 
