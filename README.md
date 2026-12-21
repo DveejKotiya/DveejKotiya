@@ -65,7 +65,6 @@ I build practical projects while exploring **AI, computer vision, Python, and so
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=DveejKotiya&show_icons=true&theme=tokyonight&bg_color=0B1020&border_color=38BDF8&title_color=FF4545" alt="GitHub stats"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DveejKotiya&layout=compact&theme=tokyonight&bg_color=0B1020&border_color=FF4545&title_color=38BDF8" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=DveejKotiya&theme=tokyonight&background=0B1020&border=38BDF8&ring=FF4545&fire=FF4545" alt="GitHub streak"/>
 
 </div>
 
