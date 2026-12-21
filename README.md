@@ -44,11 +44,9 @@ I build practical projects while exploring **AI, computer vision, Python, and so
 
 </div>
 
-| Project | What it does |
-|:--|:--|
-| 🚌 [SmartBusFaceRecognition](https://github.com/DveejKotiya/SmartBusFaceRecognition) | Face-recognition based student bus-pass verification |
-| 🤖 [MyPersonalAI](https://github.com/DveejKotiya/MyPersonalAI) | Personal AI assistant project |
-| 💧 [AquaServe](https://github.com/DveejKotiya/AquaServe-sem-6) | Water-service platform |
+- 🚌 [SmartBusFaceRecognition](https://github.com/DveejKotiya/SmartBusFaceRecognition) — Smart bus-pass verification
+- 🤖 [MyPersonalAI](https://github.com/DveejKotiya/MyPersonalAI) — Personal AI assistant
+- 💧 [AquaServe](https://github.com/DveejKotiya/AquaServe-sem-6) — Water-service platform
 
 ## 🛠️ Tech Stack
 
