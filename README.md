@@ -75,7 +75,7 @@ I enjoy turning ideas into practical projects while exploring **AI, computer vis
 - Python and problem-solving skills
 - Creating useful real-world applications
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 <div align="center">
 
