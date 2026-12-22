@@ -72,8 +72,8 @@ I enjoy turning ideas into practical projects while exploring **AI, computer vis
 
 - AI & Machine Learning
 - Computer Vision
-- Python and problem-solving
-- Building useful applications
+- Python and problem-solving skills
+- Creating useful real-world applications
 
 ## 🤝 Let's Connect
 
