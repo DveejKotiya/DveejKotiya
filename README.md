@@ -83,7 +83,7 @@ I enjoy turning ideas into practical projects while exploring **AI, computer vis
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=2300&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=STAY+CURIOUS.;KEEP+BUILDING.;MAKE+THE+NEXT+VERSION+BETTER." alt="Closing message"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=2300&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=STAY+CURIOUS.;KEEP+BUILDING.;MAKE+THE+NEXT+VERSION+BETTER." alt="Animated closing message"/>
 
 **🕷️ A NEW DAY. A NEW IDEA. A NEW BUILD.**
 
