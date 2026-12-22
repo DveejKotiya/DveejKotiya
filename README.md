@@ -45,7 +45,7 @@ I enjoy turning ideas into practical projects while exploring **AI, computer vis
 </div>
 
 - 🚌 [SmartBusFaceRecognition](https://github.com/DveejKotiya/SmartBusFaceRecognition) — Face-recognition based bus-pass verification
-- 🤖 [MyPersonalAI](https://github.com/DveejKotiya/MyPersonalAI) — Personal AI assistant
+- 🤖 [MyPersonalAI](https://github.com/DveejKotiya/MyPersonalAI) — Building a personal AI assistant
 - 💧 [AquaServe](https://github.com/DveejKotiya/AquaServe-sem-6) — Water-service platform
 
 ## 🛠️ Tech Stack
