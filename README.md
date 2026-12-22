@@ -54,7 +54,7 @@ I enjoy turning ideas into practical projects while exploring **AI, computer vis
 
 **Languages & Tools**
 
-<img src="https://skillicons.dev/icons?i=python,java,kotlin,html,css,js,git,github,opencv,mongodb,flutter&theme=dark&perline=8" alt="Technology skills"/>
+<img src="https://skillicons.dev/icons?i=python,java,kotlin,html,css,js,git,github,opencv,mongodb,flutter&theme=dark&perline=8" alt="Programming languages and development tools"/>
 
 </div>
 
