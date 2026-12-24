@@ -72,6 +72,8 @@ A few projects where I turn learning into practical builds:
 
 ## 🎯 Currently Learning
 
+Growing my skills one concept and one project at a time.
+
 - AI & Machine Learning
 - Computer Vision
 - Python and problem-solving skills
