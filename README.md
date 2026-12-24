@@ -25,7 +25,7 @@
 
 ## 👋 Hey, I’m Dveej!
 
-🎓 MSc student | 🤖 AI & Machine Learning explorer | 💻 Developer
+🎓 MSc student | 🤖 AI & Machine Learning enthusiast | 💻 Developer
 
 I love turning ideas into practical projects while exploring **AI, computer vision, Python, and software development**.
 
