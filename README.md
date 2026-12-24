@@ -33,6 +33,8 @@ I love turning ideas into practical projects while exploring **AI, computer visi
 
 ## 🚀 Featured Projects
 
+A few projects where I turn learning into practical builds:
+
 <div align="center">
 
 <a href="https://github.com/DveejKotiya/SmartBusFaceRecognition">
