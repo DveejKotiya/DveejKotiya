@@ -79,7 +79,7 @@ Growing my skills one concept and one project at a time.
 - AI & Machine Learning
 - Computer Vision
 - Python and problem-solving skills
-- Creating useful real-world applications
+- Building useful applications for real-world problems
 
 ## 🤝 Connect With Me
 
