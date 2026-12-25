@@ -33,6 +33,8 @@ I enjoy turning ideas into practical projects while exploring **AI, computer vis
 
 ## 🚀 Featured Projects
 
+Here are a few builds I’m currently proud to share:
+
 A few projects where I turn learning into practical builds:
 
 <div align="center">
