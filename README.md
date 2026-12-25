@@ -27,7 +27,7 @@
 
 🎓 MSc student | 🤖 AI & Machine Learning enthusiast | 💻 Developer
 
-I love turning ideas into practical projects while exploring **AI, computer vision, Python, and software development**.
+I enjoy turning ideas into practical projects while exploring **AI, computer vision, Python, and software development**.
 
 > **“With Great Data Comes Great Responsiblity”**
 
