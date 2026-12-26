@@ -23,7 +23,7 @@
 
 ---
 
-## 👋 Hello, I’m Dveej!
+## 👋 Hey there, I’m Dveej!
 
 🎓 MSc student | 🤖 AI & Machine Learning enthusiast | 💻 Developer
 
