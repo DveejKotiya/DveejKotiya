@@ -33,7 +33,7 @@ I build practical projects while exploring **AI, machine learning, computer visi
 
 ## 🚀 Featured Projects
 
-Here are a few builds I’m currently proud to share:
+Explore a few projects where I’m learning, experimenting, and building:
 
 A few projects where I turn learning into practical builds:
 
