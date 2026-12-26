@@ -93,6 +93,6 @@ Growing my skills one concept and one project at a time.
 
 **🕷️ A NEW DAY. A NEW IDEA. A NEW BUILD.**
 
-*Thanks for visiting my profile — keep learning and building!*
+*Thanks for visiting! Stay curious, keep building, and make every idea count.*
 
 </div>
