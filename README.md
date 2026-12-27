@@ -33,7 +33,7 @@ I enjoy building practical projects and exploring **AI, machine learning, comput
 
 ## 🚀 Featured Projects
 
-Explore a few projects where I’m learning, experimenting, and building:
+A selection of projects built through learning, experimentation, and hands-on development:
 
 A few projects where I turn learning into practical builds:
 
