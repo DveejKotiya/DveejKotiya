@@ -25,7 +25,7 @@
 
 ## 👋 Hello, fellow builder! I’m Dveej.
 
-🎓 MSc Student | 🤖 AI & Machine Learning Explorer | 💻 Developer
+🎓 MSc Student | 🤖 AI & ML Enthusiast | 💻 Developer
 
 I enjoy building practical projects and learning more about **AI, machine learning, computer vision, Python, and software development**.
 
