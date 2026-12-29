@@ -33,7 +33,7 @@ I enjoy learning by building projects in **AI, machine learning, computer vision
 
 ## 🚀 Featured Projects
 
-A few hands-on projects that reflect my interests and learning journey:
+Here are some hands-on projects from my learning and development journey:
 
 A few projects where I turn learning into practical builds:
 
