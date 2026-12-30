@@ -48,7 +48,7 @@ A few projects where I turn learning into practical builds:
 
 </div>
 
-- 🚌 [SmartBusFaceRecognition](https://github.com/DveejKotiya/SmartBusFaceRecognition) — A computer vision solution for face-based bus-pass verification
+- 🚌 [SmartBusFaceRecognition](https://github.com/DveejKotiya/SmartBusFaceRecognition) — A face-recognition solution to help verify bus passes
 - 🤖 [MyPersonalAI](https://github.com/DveejKotiya/MyPersonalAI) — A personal AI assistant project focused on practical intelligent features
 - 💧 [AquaServe](https://github.com/DveejKotiya/AquaServe-sem-6) — A digital platform designed to support easier access to water services
 
