@@ -33,7 +33,7 @@ I learn by building projects and exploring **AI, machine learning, computer visi
 
 ## 🚀 Featured Projects
 
-Here are some hands-on projects from my learning and development journey:
+Take a look at a few projects from my hands-on learning journey:
 
 A few projects where I turn learning into practical builds:
 
