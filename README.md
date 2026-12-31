@@ -27,7 +27,7 @@
 
 🎓 MSc Student | 🤖 AI & ML Explorer | 💻 Developer
 
-I learn by building projects and exploring **AI, machine learning, computer vision, Python, and software development**.
+I grow my skills by building projects in **AI, machine learning, computer vision, Python, and software development**.
 
 > **“With Great Data Comes Great Responsiblity”**
 
