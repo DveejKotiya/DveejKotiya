@@ -33,7 +33,7 @@ I grow my skills by building projects in **AI, machine learning, computer vision
 
 ## 🚀 Featured Projects
 
-Take a look at a few projects from my hands-on learning journey:
+Explore some of the projects I’ve worked on while learning and experimenting:
 
 A few projects where I turn learning into practical builds:
 
