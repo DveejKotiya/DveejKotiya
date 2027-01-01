@@ -84,6 +84,7 @@ Growing my skills one concept and one project at a time.
 - Learning to evaluate model results and handle uncertain predictions.
 - Building projects with clear documentation and maintainable structure.
 - Exploring APIs and connecting application components effectively.
+- Turning ideas into small experiments, then improving them through testing.
 - Computer Vision
 - Python and problem-solving skills
 - Building useful applications for real-world problems
