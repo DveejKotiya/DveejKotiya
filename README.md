@@ -77,6 +77,7 @@ A few projects where I turn learning into practical builds:
 Growing my skills one concept and one project at a time.
 
 - AI & Machine Learning
+- Strengthening Python fundamentals and writing cleaner, reusable code.
 - Computer Vision
 - Python and problem-solving skills
 - Building useful applications for real-world problems
