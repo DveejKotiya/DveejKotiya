@@ -82,6 +82,7 @@ Growing my skills one concept and one project at a time.
 - Exploring how machine learning models learn patterns from data.
 - Improving computer-vision workflows for practical applications.
 - Learning to evaluate model results and handle uncertain predictions.
+- Building projects with clear documentation and maintainable structure.
 - Computer Vision
 - Python and problem-solving skills
 - Building useful applications for real-world problems
