@@ -95,6 +95,7 @@ Growing my skills one concept and one project at a time.
 - **Build with purpose:** focus on problems worth solving.
 - **Keep it simple:** prefer clear and readable solutions.
 - **Test often:** check changes before calling them complete.
+- **Learn from errors:** use debugging to understand the cause.
 
 ## 🤝 Connect With Me
 
