@@ -92,6 +92,7 @@ Growing my skills one concept and one project at a time.
 ## ✨ Development Principles
 
 - **Stay curious:** keep exploring new tools and ideas.
+- **Build with purpose:** focus on problems worth solving.
 
 ## 🤝 Connect With Me
 
