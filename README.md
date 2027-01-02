@@ -89,6 +89,10 @@ Growing my skills one concept and one project at a time.
 - Python and problem-solving skills
 - Building useful applications for real-world problems
 
+## ✨ Development Principles
+
+- **Stay curious:** keep exploring new tools and ideas.
+
 ## 🤝 Connect With Me
 
 <div align="center">
