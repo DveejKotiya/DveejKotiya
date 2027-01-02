@@ -93,6 +93,7 @@ Growing my skills one concept and one project at a time.
 
 - **Stay curious:** keep exploring new tools and ideas.
 - **Build with purpose:** focus on problems worth solving.
+- **Keep it simple:** prefer clear and readable solutions.
 
 ## 🤝 Connect With Me
 
