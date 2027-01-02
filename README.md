@@ -96,6 +96,7 @@ Growing my skills one concept and one project at a time.
 - **Keep it simple:** prefer clear and readable solutions.
 - **Test often:** check changes before calling them complete.
 - **Learn from errors:** use debugging to understand the cause.
+- **Document clearly:** make projects easier for others to follow.
 
 ## 🤝 Connect With Me
 
