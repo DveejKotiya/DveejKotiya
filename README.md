@@ -98,6 +98,7 @@ Growing my skills one concept and one project at a time.
 - **Learn from errors:** use debugging to understand the cause.
 - **Document clearly:** make projects easier for others to follow.
 - **Improve gradually:** refine projects through regular feedback.
+- **Share knowledge:** learn openly and support the developer community.
 
 ## 🤝 Connect With Me
 
